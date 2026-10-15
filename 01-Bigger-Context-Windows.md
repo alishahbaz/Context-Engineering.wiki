@@ -53,4 +53,4 @@ Long-running AI agents need careful context management.
 
 ---
 
-[Home](README) | [Next: 2. Context Rot](./02-Context-Rot)
+[Home](Home) | [Next: 2. Context Rot](./02-Context-Rot)
