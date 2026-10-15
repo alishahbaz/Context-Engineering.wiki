@@ -76,4 +76,4 @@ The goal is not maximum information. The goal is the right information at the ri
 
 ---
 
-[Previous: 2. Context Rot](./02-Context-Rot) | [Next: 4. Inside an Agent Context Window](./04-Inside-Agent-Context-Window)
+[Previous: 2. Context Rot](02-Context-Rot) | [Next: 4. Inside an Agent Context Window](04-Inside-Agent-Context-Window)
