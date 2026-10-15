@@ -83,7 +83,7 @@ Rules:
 
 Before continuing a long agent run:
 
-- [+] Are all saved conclusions verified?
+- [x] Are all saved conclusions verified?
 - [x] Is the history too long?
 - [x] Are there too many tools?
 - [x] Are there contradictions?
